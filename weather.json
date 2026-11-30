@@ -2,11 +2,11 @@
   "location": "Kriens",
   "source": "MeteoSchweiz Open Data",
   "forecast_item": "20261130-ch",
-  "updated": "2026-11-30T03:42:57.394152+01:00",
+  "updated": "2026-11-30T14:33:39.907638+01:00",
   "current_measurement": {
-    "temperature_c": 3.1,
+    "temperature_c": 7.4,
     "station": "Luzern",
-    "measured_at": "2026-11-30T03:30:00+01:00"
+    "measured_at": "2026-11-30T14:20:00+01:00"
   },
   "days": [
     {
