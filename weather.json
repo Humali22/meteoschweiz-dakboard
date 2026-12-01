@@ -1,69 +1,45 @@
 {
   "location": "Kriens",
   "source": "MeteoSchweiz Open Data",
-  "forecast_item": "20261130-ch",
-  "updated": "2026-11-30T14:33:39.907638+01:00",
+  "forecast_item": "20261201-ch",
+  "updated": "2026-12-01T06:46:10.448711+01:00",
   "current_measurement": {
-    "temperature_c": 7.4,
+    "temperature_c": 5.2,
     "station": "Luzern",
-    "measured_at": "2026-11-30T14:20:00+01:00"
+    "measured_at": "2026-12-01T06:30:00+01:00"
   },
   "days": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "label": "Heute",
       "symbol": "🌤️",
       "symbol_code": "3",
-      "min_c": 1.9,
-      "max_c": 4.5,
-      "rain_mm": 0.5,
-      "rain_probability_3h": [
-        0.0,
-        63.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "wind_max_kmh": 4,
-      "gust_max_kmh": 8,
-      "wind_dir_deg": 5.0,
-      "wind_dir_cardinal": "N",
-      "wind_dir_arrow": "↑"
-    },
-    {
-      "date": "2026-12-01",
-      "label": "Di",
-      "symbol": "🌧️",
-      "symbol_code": "35",
-      "min_c": 0.9,
-      "max_c": 3.2,
+      "min_c": 1.1,
+      "max_c": 5.4,
       "rain_mm": 0.0,
       "rain_probability_3h": [
         0.0,
         4.0,
         4.0,
-        2.0,
+        0.0,
         0.0,
         0.0,
         0.0,
         0.0
       ],
       "wind_max_kmh": 4,
-      "gust_max_kmh": 8,
-      "wind_dir_deg": 0.0,
-      "wind_dir_cardinal": "N",
-      "wind_dir_arrow": "↑"
+      "gust_max_kmh": 7,
+      "wind_dir_deg": 336.0,
+      "wind_dir_cardinal": "NW",
+      "wind_dir_arrow": "↖"
     },
     {
       "date": "2026-12-02",
       "label": "Mi",
       "symbol": "🌤️",
       "symbol_code": "1",
-      "min_c": -0.2,
-      "max_c": 3.8,
+      "min_c": -0.7,
+      "max_c": 3.5,
       "rain_mm": 0.0,
       "rain_probability_3h": [
         0.0,
@@ -75,35 +51,35 @@
         0.0,
         0.0
       ],
-      "wind_max_kmh": 4,
-      "gust_max_kmh": 9,
-      "wind_dir_deg": 229.0,
-      "wind_dir_cardinal": "SW",
-      "wind_dir_arrow": "↙"
+      "wind_max_kmh": 3,
+      "gust_max_kmh": 7,
+      "wind_dir_deg": 256.0,
+      "wind_dir_cardinal": "W",
+      "wind_dir_arrow": "←"
     },
     {
       "date": "2026-12-03",
       "label": "Do",
-      "symbol": "🌤️",
-      "symbol_code": "3",
-      "min_c": 1.2,
-      "max_c": 5.0,
+      "symbol": "🌧️",
+      "symbol_code": "35",
+      "min_c": -0.6,
+      "max_c": 2.9,
       "rain_mm": 0.0,
       "rain_probability_3h": [
+        0.0,
+        4.0,
+        2.0,
         6.0,
-        8.0,
-        12.0,
-        14.0,
-        12.0,
-        4.0,
-        4.0,
-        8.0
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ],
       "wind_max_kmh": 4,
-      "gust_max_kmh": 10,
-      "wind_dir_deg": 272.0,
-      "wind_dir_cardinal": "W",
-      "wind_dir_arrow": "←"
+      "gust_max_kmh": 8,
+      "wind_dir_deg": 246.0,
+      "wind_dir_cardinal": "SW",
+      "wind_dir_arrow": "↙"
     },
     {
       "date": "2026-12-04",
@@ -111,23 +87,47 @@
       "symbol": "🌧️",
       "symbol_code": "35",
       "min_c": 0.3,
-      "max_c": 3.0,
+      "max_c": 2.5,
       "rain_mm": 0.0,
       "rain_probability_3h": [
-        6.0,
-        6.0,
-        4.0,
-        4.0,
+        0.0,
+        0.0,
         2.0,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0
       ],
       "wind_max_kmh": 4,
-      "gust_max_kmh": 12,
-      "wind_dir_deg": 347.0,
+      "gust_max_kmh": 10,
+      "wind_dir_deg": 5.0,
       "wind_dir_cardinal": "N",
       "wind_dir_arrow": "↑"
+    },
+    {
+      "date": "2026-12-05",
+      "label": "Sa",
+      "symbol": "🌧️",
+      "symbol_code": "35",
+      "min_c": -0.7,
+      "max_c": 2.0,
+      "rain_mm": 0.0,
+      "rain_probability_3h": [
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0
+      ],
+      "wind_max_kmh": 5,
+      "gust_max_kmh": 15,
+      "wind_dir_deg": 26.0,
+      "wind_dir_cardinal": "NO",
+      "wind_dir_arrow": "↗"
     }
   ]
 }
