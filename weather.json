@@ -2,40 +2,16 @@
   "location": "Kriens",
   "source": "MeteoSchweiz Open Data",
   "forecast_item": "20261208-ch",
-  "updated": "2026-12-08T11:54:25.701521+01:00",
+  "updated": "2026-12-09T00:31:24.373351+01:00",
   "current_measurement": {
-    "temperature_c": -0.1,
+    "temperature_c": 0.7,
     "station": "Luzern",
-    "measured_at": "2026-12-08T11:30:00+01:00"
+    "measured_at": "2026-12-09T00:20:00+01:00"
   },
   "days": [
     {
-      "date": "2026-12-08",
-      "label": "Heute",
-      "symbol": "🌤️",
-      "symbol_code": "3",
-      "min_c": -0.8,
-      "max_c": 1.3,
-      "rain_mm": 0.0,
-      "rain_probability_3h": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "wind_max_kmh": 6,
-      "gust_max_kmh": 10,
-      "wind_dir_deg": 295.0,
-      "wind_dir_cardinal": "NW",
-      "wind_dir_arrow": "↖"
-    },
-    {
       "date": "2026-12-09",
-      "label": "Mi",
+      "label": "Heute",
       "symbol": "🌧️",
       "symbol_code": "17",
       "min_c": -1.9,
@@ -128,6 +104,30 @@
       "wind_dir_deg": 256.0,
       "wind_dir_cardinal": "W",
       "wind_dir_arrow": "←"
+    },
+    {
+      "date": "2026-12-13",
+      "label": "So",
+      "symbol": "🌤️",
+      "symbol_code": "3",
+      "min_c": -0.4,
+      "max_c": 4.9,
+      "rain_mm": 1.2,
+      "rain_probability_3h": [
+        12.0,
+        8.0,
+        8.0,
+        14.0,
+        33.0,
+        25.0,
+        53.0,
+        43.0
+      ],
+      "wind_max_kmh": 4,
+      "gust_max_kmh": 17,
+      "wind_dir_deg": 246.0,
+      "wind_dir_cardinal": "SW",
+      "wind_dir_arrow": "↙"
     }
   ]
 }
