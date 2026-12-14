@@ -1,93 +1,45 @@
 {
   "location": "Kriens",
   "source": "MeteoSchweiz Open Data",
-  "forecast_item": "20261213-ch",
-  "updated": "2026-12-13T08:32:51.749104+01:00",
+  "forecast_item": "20261214-ch",
+  "updated": "2026-12-14T01:52:09.221591+01:00",
   "current_measurement": {
-    "temperature_c": 0.5,
+    "temperature_c": 4.9,
     "station": "Luzern",
-    "measured_at": "2026-12-13T08:20:00+01:00"
+    "measured_at": "2026-12-14T01:40:00+01:00"
   },
   "days": [
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "label": "Heute",
       "symbol": "🌧️",
-      "symbol_code": "17",
-      "min_c": -1.8,
-      "max_c": 6.2,
-      "rain_mm": 3.3,
-      "rain_probability_3h": [
-        0.0,
-        0.0,
-        16.0,
-        75.0,
-        84.0,
-        90.0,
-        61.0,
-        33.0
-      ],
-      "wind_max_kmh": 15,
-      "gust_max_kmh": 46,
-      "wind_dir_deg": 255.0,
-      "wind_dir_cardinal": "W",
-      "wind_dir_arrow": "←"
-    },
-    {
-      "date": "2026-12-14",
-      "label": "Mo",
-      "symbol": "🌧️",
       "symbol_code": "35",
-      "min_c": 3.4,
-      "max_c": 7.2,
+      "min_c": 3.3,
+      "max_c": 6.8,
       "rain_mm": 0.0,
       "rain_probability_3h": [
-        6.0,
         0.0,
         0.0,
-        2.0,
+        0.0,
+        0.0,
         4.0,
-        10.0,
-        8.0,
+        4.0,
+        0.0,
         0.0
       ],
-      "wind_max_kmh": 9,
-      "gust_max_kmh": 28,
-      "wind_dir_deg": 251.0,
-      "wind_dir_cardinal": "W",
-      "wind_dir_arrow": "←"
+      "wind_max_kmh": 6,
+      "gust_max_kmh": 16,
+      "wind_dir_deg": 31.0,
+      "wind_dir_cardinal": "NO",
+      "wind_dir_arrow": "↗"
     },
     {
       "date": "2026-12-15",
       "label": "Di",
       "symbol": "🌤️",
       "symbol_code": "1",
-      "min_c": 1.9,
-      "max_c": 6.8,
-      "rain_mm": 0.0,
-      "rain_probability_3h": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "wind_max_kmh": 3,
-      "gust_max_kmh": 6,
-      "wind_dir_deg": 256.0,
-      "wind_dir_cardinal": "W",
-      "wind_dir_arrow": "←"
-    },
-    {
-      "date": "2026-12-16",
-      "label": "Mi",
-      "symbol": "🌧️",
-      "symbol_code": "26",
-      "min_c": 1.0,
-      "max_c": 6.8,
+      "min_c": 1.6,
+      "max_c": 6.1,
       "rain_mm": 0.0,
       "rain_probability_3h": [
         0.0,
@@ -100,18 +52,18 @@
         0.0
       ],
       "wind_max_kmh": 4,
-      "gust_max_kmh": 7,
-      "wind_dir_deg": 239.0,
-      "wind_dir_cardinal": "SW",
-      "wind_dir_arrow": "↙"
+      "gust_max_kmh": 6,
+      "wind_dir_deg": 299.0,
+      "wind_dir_cardinal": "NW",
+      "wind_dir_arrow": "↖"
     },
     {
-      "date": "2026-12-17",
-      "label": "Do",
+      "date": "2026-12-16",
+      "label": "Mi",
       "symbol": "🌤️",
-      "symbol_code": "3",
-      "min_c": 1.3,
-      "max_c": 7.1,
+      "symbol_code": "2",
+      "min_c": 1.1,
+      "max_c": 5.9,
       "rain_mm": 0.0,
       "rain_probability_3h": [
         0.0,
@@ -120,14 +72,62 @@
         0.0,
         0.0,
         0.0,
-        2.0,
-        2.0
+        0.0,
+        0.0
       ],
-      "wind_max_kmh": 5,
-      "gust_max_kmh": 13,
-      "wind_dir_deg": 222.0,
+      "wind_max_kmh": 4,
+      "gust_max_kmh": 6,
+      "wind_dir_deg": 245.0,
       "wind_dir_cardinal": "SW",
       "wind_dir_arrow": "↙"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "Do",
+      "symbol": "🌤️",
+      "symbol_code": "3",
+      "min_c": 1.4,
+      "max_c": 6.8,
+      "rain_mm": 0.0,
+      "rain_probability_3h": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0
+      ],
+      "wind_max_kmh": 4,
+      "gust_max_kmh": 12,
+      "wind_dir_deg": 238.0,
+      "wind_dir_cardinal": "SW",
+      "wind_dir_arrow": "↙"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Fr",
+      "symbol": "🌤️",
+      "symbol_code": "3",
+      "min_c": 2.0,
+      "max_c": 6.9,
+      "rain_mm": 0.0,
+      "rain_probability_3h": [
+        6.0,
+        4.0,
+        2.0,
+        2.0,
+        16.0,
+        27.0,
+        27.0,
+        20.0
+      ],
+      "wind_max_kmh": 4,
+      "gust_max_kmh": 14,
+      "wind_dir_deg": 280.0,
+      "wind_dir_cardinal": "W",
+      "wind_dir_arrow": "←"
     }
   ]
 }
