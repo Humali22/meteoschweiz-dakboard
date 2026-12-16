@@ -1,20 +1,20 @@
 {
   "location": "Kriens",
   "source": "MeteoSchweiz Open Data",
-  "forecast_item": "20261215-ch",
-  "updated": "2026-12-15T16:24:49.694295+01:00",
+  "forecast_item": "20261216-ch",
+  "updated": "2026-12-16T09:30:48.408845+01:00",
   "current_measurement": {
-    "temperature_c": 6.3,
+    "temperature_c": 2.2,
     "station": "Luzern",
-    "measured_at": "2026-12-15T16:10:00+01:00"
+    "measured_at": "2026-12-16T09:20:00+01:00"
   },
   "days": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "label": "Heute",
       "symbol": "🌤️",
-      "symbol_code": "1",
-      "min_c": 1.9,
+      "symbol_code": "2",
+      "min_c": 1.5,
       "max_c": 7.2,
       "rain_mm": 0.0,
       "rain_probability_3h": [
@@ -28,34 +28,10 @@
         0.0
       ],
       "wind_max_kmh": 4,
-      "gust_max_kmh": 8,
-      "wind_dir_deg": 162.0,
+      "gust_max_kmh": 6,
+      "wind_dir_deg": 192.0,
       "wind_dir_cardinal": "S",
       "wind_dir_arrow": "↓"
-    },
-    {
-      "date": "2026-12-16",
-      "label": "Mi",
-      "symbol": "🌤️",
-      "symbol_code": "2",
-      "min_c": 1.0,
-      "max_c": 6.4,
-      "rain_mm": 0.0,
-      "rain_probability_3h": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        2.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "wind_max_kmh": 4,
-      "gust_max_kmh": 6,
-      "wind_dir_deg": 246.0,
-      "wind_dir_cardinal": "SW",
-      "wind_dir_arrow": "↙"
     },
     {
       "date": "2026-12-17",
@@ -63,6 +39,30 @@
       "symbol": "🌤️",
       "symbol_code": "3",
       "min_c": 1.0,
+      "max_c": 7.0,
+      "rain_mm": 0.0,
+      "rain_probability_3h": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wind_max_kmh": 4,
+      "gust_max_kmh": 9,
+      "wind_dir_deg": 221.0,
+      "wind_dir_cardinal": "SW",
+      "wind_dir_arrow": "↙"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Fr",
+      "symbol": "🌤️",
+      "symbol_code": "3",
+      "min_c": 2.0,
       "max_c": 6.9,
       "rain_mm": 0.0,
       "rain_probability_3h": [
@@ -73,35 +73,11 @@
         0.0,
         0.0,
         0.0,
-        0.0
+        2.0
       ],
       "wind_max_kmh": 4,
-      "gust_max_kmh": 7,
-      "wind_dir_deg": 220.0,
-      "wind_dir_cardinal": "SW",
-      "wind_dir_arrow": "↙"
-    },
-    {
-      "date": "2026-12-18",
-      "label": "Fr",
-      "symbol": "🌤️",
-      "symbol_code": "3",
-      "min_c": 1.8,
-      "max_c": 6.3,
-      "rain_mm": 0.0,
-      "rain_probability_3h": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        2.0,
-        0.0,
-        4.0,
-        12.0
-      ],
-      "wind_max_kmh": 4,
-      "gust_max_kmh": 13,
-      "wind_dir_deg": 241.0,
+      "gust_max_kmh": 11,
+      "wind_dir_deg": 246.0,
       "wind_dir_cardinal": "SW",
       "wind_dir_arrow": "↙"
     },
@@ -110,24 +86,48 @@
       "label": "Sa",
       "symbol": "🌤️",
       "symbol_code": "3",
-      "min_c": 1.8,
-      "max_c": 7.2,
+      "min_c": 2.2,
+      "max_c": 7.0,
       "rain_mm": 0.0,
       "rain_probability_3h": [
-        20.0,
-        10.0,
+        0.0,
+        2.0,
         2.0,
         0.0,
-        10.0,
-        20.0,
-        18.0,
-        14.0
+        2.0,
+        8.0,
+        6.0,
+        2.0
       ],
-      "wind_max_kmh": 6,
-      "gust_max_kmh": 16,
-      "wind_dir_deg": 233.0,
-      "wind_dir_cardinal": "SW",
-      "wind_dir_arrow": "↙"
+      "wind_max_kmh": 5,
+      "gust_max_kmh": 13,
+      "wind_dir_deg": 257.0,
+      "wind_dir_cardinal": "W",
+      "wind_dir_arrow": "←"
+    },
+    {
+      "date": "2026-12-20",
+      "label": "So",
+      "symbol": "🌧️",
+      "symbol_code": "14",
+      "min_c": 2.6,
+      "max_c": 6.1,
+      "rain_mm": 2.2,
+      "rain_probability_3h": [
+        10.0,
+        18.0,
+        22.0,
+        35.0,
+        51.0,
+        57.0,
+        53.0,
+        51.0
+      ],
+      "wind_max_kmh": 5,
+      "gust_max_kmh": 15,
+      "wind_dir_deg": 260.0,
+      "wind_dir_cardinal": "W",
+      "wind_dir_arrow": "←"
     }
   ]
 }
